@@ -44,3 +44,12 @@ Tài liệu tham khảo nhanh (song ngữ Việt / Anh & đa ngôn ngữ FDI) v�
 - **Telegram:** `@gpkdtoanquoc`
 - **Email:** contact@gpkdtoanquoc.com
 - **Website:** https://gpkdtoanquoc.com/
+### Cập Nhật Pháp Lý & FDI v13 (12/2026)
+
+- [Vietnam Company Setup Cost 2026 & Decree 252/2026 Exit-Ban Guide (Markdown)](https://github.com/GPKDTOANQUOC/gpkd-fdi-vietnam-2026/blob/main/vietnam-fdi-2026-cost-exit-ban-guide.md)
+- [Kinh nghiệm chọn dịch vụ GPKD an toàn 1-1 (2026)](https://gpkdtoanquoc.com/kinh-nghiem-chon-dich-vu-lam-giay-phep-kinh-doanh-an-toan-2026)
+- [Thay đổi Người đại diện theo pháp luật & Đồng bộ VNeID tổ chức (Mẫu 13)](https://gpkdtoanquoc.com/thay-doi-nguoi-dai-dien-theo-phap-luat-vneid-2026)
+- [Mã ngành Phòng khám, Nha khoa, Thú y, Mắt kính & Lữ hành (QĐ 36/2025)](https://gpkdtoanquoc.com/ma-nganh-phong-kham-nha-khoa-thu-y-lu-hanh-2026)
+- [Nghị định 252/2026/NĐ-CP: Tạm hoãn xuất cảnh, bỏ địa chỉ 120 ngày & eTax Mobile](https://gpkdtoanquoc.com/nghi-dinh-252-2026-tam-hoan-xuat-canh-no-thue-bo-dia-chi)
+- [Decree 252/2026/ND-CP: Vietnam Tax-Debt Exit Ban Guide (EN)](https://gpkdtoanquoc.com/en/decree-252-2026-vietnam-tax-exit-ban-abandoned-address)
+- [Vietnam Company Setup Cost 2026: No-IRC vs Decree 96/2026 & DT1–DT4 Visa (EN)](https://gpkdtoanquoc.com/en/vietnam-company-setup-cost-2026)
