@@ -53,3 +53,9 @@ Tài liệu tham khảo nhanh (song ngữ Việt / Anh & đa ngôn ngữ FDI) v�
 - [Nghị định 252/2026/NĐ-CP: Tạm hoãn xuất cảnh, bỏ địa chỉ 120 ngày & eTax Mobile](https://gpkdtoanquoc.com/nghi-dinh-252-2026-tam-hoan-xuat-canh-no-thue-bo-dia-chi)
 - [Decree 252/2026/ND-CP: Vietnam Tax-Debt Exit Ban Guide (EN)](https://gpkdtoanquoc.com/en/decree-252-2026-vietnam-tax-exit-ban-abandoned-address)
 - [Vietnam Company Setup Cost 2026: No-IRC vs Decree 96/2026 & DT1–DT4 Visa (EN)](https://gpkdtoanquoc.com/en/vietnam-company-setup-cost-2026)
+### Cập Nhật ĐKKD Sạch v14 (C38–C40 — 15/12/2026)
+
+- [Cẩm nang ĐKKD Sạch 2026: Thừa mã ngành, XNK NĐ 342/2026 & VNeID NĐ 296/2026 (Markdown)](https://github.com/GPKDTOANQUOC/gpkd-fdi-vietnam-2026/blob/main/ma-nganh-xnk-vneid-nd296-2026.md)
+- [Rút bỏ hay bổ sung mã ngành khi vướng Hải quan, Ngân hàng, FDI 2026 (C38)](https://gpkdtoanquoc.com/rut-bo-hay-bo-sung-ma-nganh-nghe-khi-vuong-hai-quan-ngan-hang-fdi-2026)
+- [Mã ngành Xuất nhập khẩu trên GPKD & NĐ 342/2026/NĐ-CP (C39)](https://gpkdtoanquoc.com/ma-nganh-xuat-nhap-khau-tren-giay-phep-kinh-doanh-2026)
+- [5 điểm mới Nghị định 296/2026/NĐ-CP về VNeID & Cấm đứng tên hộ (C40)](https://gpkdtoanquoc.com/nghi-dinh-296-2026-dang-ky-doanh-nghiep-vneid-cam-dung-ten-ho)
