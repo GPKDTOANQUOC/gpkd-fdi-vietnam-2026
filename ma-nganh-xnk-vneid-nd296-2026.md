@@ -2,7 +2,7 @@
 
 ![Bảng giá dịch vụ GPKD 2026 toàn quốc](https://gpkdtoanquoc.com/img/pin-bang-gia-gpkd-2026.png)
 
-Tổng hợp 3 vướng mắc hồ sơ ĐKKD thực tế nhất năm 2026 khiến doanh nghiệp Việt Nam và FDI bị Ngân hàng (KYC), Hải quan hoặc Sở KH&ĐT trả hồ sơ, kèm giải pháp xử lý 100% online toàn quốc.
+Tổng hợp 3 vướng mắc hồ sơ ĐKKD thực tế nhất năm 2026 khiến doanh nghiệp Việt Nam và FDI bị Ngân hàng (KYC), Hải quan hoặc Sở Tài chính trả hồ sơ, kèm giải pháp xử lý 100% online toàn quốc.
 
 | Vấn đề thực tế 2026 | Quy định pháp lý áp dụng | Rủi ro hay gặp | Hướng xử lý chuẩn | Bài hướng dẫn gốc |
 | :--- | :--- | :--- | :--- | :--- |
@@ -18,6 +18,6 @@ Tổng hợp 3 vướng mắc hồ sơ ĐKKD thực tế nhất năm 2026 khiế
 ## Thông tin chuyên viên xử lý 1-1 (Toàn quốc 100% online)
 - **Chuyên viên**: Dương Hòa Thuận — Dịch vụ Giấy phép kinh doanh toàn quốc (chỉ làm hồ sơ ĐKKD/HKD/FDI, không làm dịch vụ kế toán/thuế)
 - **Địa chỉ hồ sơ giấy (NAP)**: 22 Nguyễn Bỉnh Khiêm, Phường Long Khánh, Thành phố Đồng Nai, Việt Nam
-- **Zalo / WhatsApp**: 0899 274 247 (+84 899 274 247) — Gửi ảnh thông báo sửa đổi bổ sung từ Sở/Ngân hàng để được xem giúp 2 phút miễn phí
+- **Zalo / WhatsApp**: 0899 274 247 (+84 899 274 247) — Gửi ảnh thông báo sửa đổi bổ sung từ Sở Tài chính/Ngân hàng để được xem giúp 2 phút miễn phí
 - **Telegram**: @gpkdtoanquoc | **Email**: contact@gpkdtoanquoc.com
 - **Website & Bảng giá**: https://gpkdtoanquoc.com/ | https://gpkdtoanquoc.com/bang-gia
