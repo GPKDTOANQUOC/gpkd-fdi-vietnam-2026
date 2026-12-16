@@ -59,3 +59,7 @@ Tài liệu tham khảo nhanh (song ngữ Việt / Anh & đa ngôn ngữ FDI) v�
 - [Rút bỏ hay bổ sung mã ngành khi vướng Hải quan, Ngân hàng, FDI 2026 (C38)](https://gpkdtoanquoc.com/rut-bo-hay-bo-sung-ma-nganh-nghe-khi-vuong-hai-quan-ngan-hang-fdi-2026)
 - [Mã ngành Xuất nhập khẩu trên GPKD & NĐ 342/2026/NĐ-CP (C39)](https://gpkdtoanquoc.com/ma-nganh-xuat-nhap-khau-tren-giay-phep-kinh-doanh-2026)
 - [5 điểm mới Nghị định 296/2026/NĐ-CP về VNeID & Cấm đứng tên hộ (C40)](https://gpkdtoanquoc.com/nghi-dinh-296-2026-dang-ky-doanh-nghiep-vneid-cam-dung-ten-ho)
+### Cập Nhật FDI Tiếng Trung & Liên Kết Chéo (16/12/2026)
+
+- [2026年越南FDI注册与变更实务指南 (中文)](./zh/vietnam-fdi-2026-guide-zh.md)
+- [Thông báo nghĩa vụ thuế Mẫu 01/NVT (TT 89/2026/TT-BTC) & Lưu ý trước khi Thay đổi GPKD (Substack)](https://gpkdtoanquoc.substack.com/p/thong-bao-nghia-vu-thue-mau-01nvt)
